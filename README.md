@@ -263,6 +263,7 @@ Floot is listed in the [official MCP Registry](https://registry.modelcontextprot
 clients/                     Ready-to-paste config for MCP clients
 mcp.json                     Generic MCP server definition
 .cursor-plugin/plugin.json   Cursor Marketplace plugin manifest
+plugins/floot/               Claude plugin (skills and the Floot connector)
 assets/logo.svg              Logo
 ```
 
